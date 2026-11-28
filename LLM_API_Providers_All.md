@@ -1,10 +1,10 @@
-# 国内外大模型 API 调用服务提供商全量汇总
+# 中大型模型 API 提供商名单
 
-> 📅 最后更新：2026-06-06
+> 📅 最后更新：2026-11-28
 > 📂 所属项目：FreeLLM-API-KeyHub
-> 📝 定位：全量数据源 / 检索底稿（不区分是否免费）
+> 📝 定位：中大型模型 API 提供商名单（不区分是否免费）
 
-本文档旨在收集国内外所有主流大模型 API 调用服务提供商（不区分是否带有免费额度），作为全量检索资料，供后续筛选和二次整理使用。
+本文档收集中大型模型 API 调用服务提供商（不区分是否带有免费额度），作为检索资料供后续筛选和二次整理使用。第三方自建/聚合中转服务商全量汇总见 [Third_Party_API_Relays_All.md](Third_Party_API_Relays_All.md)，推荐名单见 [Third_Party_API_Relays.md](Third_Party_API_Relays.md)。
 
 ---
 
@@ -54,17 +54,13 @@
 | **白山云 AI** | [https://ai.baishan.com/](https://ai.baishan.com/) | 基于全球边缘节点的云服务，聚合调用国产主流大模型，主打超低延迟，最高 ¥450 体验金。 |
 | **PPIO 派欧云** | [https://ppio.com/](https://ppio.com/) | 提供去中心化算力基础设施，支持 DeepSeek 等主流开源模型推理，初创企业扶持最高 10 万元。 |
 | **摩尔线程 AI** | [https://code.mthreads.com/](https://code.mthreads.com/) | 基于国产 GPU 硬件 (MTT S5000) 的算力平台，提供极具性价比的 Coding Plan，30 天免费试用。 |
-| **AiHubMix** | [https://aihubmix.com/](https://aihubmix.com/) | 典型的国内外模型聚合中转服务，支持数百种模型一站式调用，多款模型永久免费。 |
 | **中国移动 MoMA** | [https://cloud.10086.cn/](https://cloud.10086.cn/) | 中国移动推出的一站式模型服务平台，聚合九天大模型及 DeepSeek、Qwen、Kimi、GLM 等主流模型，具备央企合规优势。 |
 | **中国电信 (天翼AI)** | [https://www.teleai.com.cn/](https://www.teleai.com.cn/) | 基于自研 TeleChat 大模型的天翼 AI 开放平台，提供多类 API 服务，侧重政企行业定制与企业级安全防护。 |
 | **中国联通 (元景)** | [https://maas.ai-yuanjing.com/](https://maas.ai-yuanjing.com/) | 联通元景大模型 MaaS 平台，支持模型纳管、智能体编排，兼容 OpenAI 标准接口和 MCP 协议。 |
-| **非线智能 (NoneLinear)** | [https://nonelinear.com/](https://nonelinear.com/) | 企业级 API 聚合平台，支持上百款模型及 OpenAI/Anthropic/Gemini 多协议转换，主打高可用与全链路透明。 |
-| **DMXAPI** | [https://www.dmxapi.com/](https://www.dmxapi.com/) | 由 LangChain 中文网提供的 API 聚合服务，汇聚国内外超 100 个主流大模型，降低新手开发门槛。 |
 | **网易有道 ThinkFlow** | [https://ai.youdao.com/](https://ai.youdao.com/) | 网易有道推出的大模型聚合平台，支持多模型无缝切换、智能路由及负载均衡，提供高可用 API 调用。 |
 | **猎户星空** | [https://www.ainirobot.com/](https://www.ainirobot.com/) | 专注机器人场景，通过 AgentOS 结合大模型实现多模态交互与机器人自主决策。 |
 | **知乎 (知海图AI)** | [https://zhihai.zhihu.com/](https://zhihai.zhihu.com/) | 与面壁智能合作自研，落地于知乎搜索和问答场景，致力于提供可信赖的优质信息。 |
 | **StreamLake (快手)** | [https://www.streamlake.ai/](https://www.streamlake.ai/) | 快手旗下的 ToB 品牌，提供基于大模型的视频及图像处理 API 和企业级 AI 解决方案。 |
-| **数眼智能 (DataEye)** | [https://www.dataeye.com/](https://www.dataeye.com/) | 提供大模型 API 聚合与调用服务，侧重于游戏、营销垂直场景的 AI 辅助创作。 |
 
 ---
 
@@ -106,7 +102,6 @@
 
 | 服务提供商名 | 访问地址 | 必要说明 |
 | --- | --- | --- |
-| **OpenRouter** | [https://openrouter.ai/](https://openrouter.ai/) | 全球最著名的模型聚合网关，统一接口支持数百种模型，提供透明比价，25+ 免费模型永久可用。 |
 | **Microsoft Azure OpenAI** | [https://azure.microsoft.com/](https://azure.microsoft.com/) | 微软企业云，提供极其合规、企业级 SLA 的 OpenAI 模型接口调用，HIPAA/SOC2 合规。 |
 | **AWS Bedrock** | [https://aws.amazon.com/bedrock/](https://aws.amazon.com/bedrock/) | 亚马逊的全托管服务，聚合 Claude、Llama、Mistral、Nova、Titan 等多家大模型。 |
 | **Groq** | [https://console.groq.com/](https://console.groq.com/) | 基于自研 LPU 硬件，提供极其夸张的 Llama、DeepSeek 闪电级推理速度，永久免费层全模型可用。 |
@@ -132,8 +127,6 @@
 | **BentoCloud** | [https://www.bentoml.com/](https://www.bentoml.com/) | BentoML 的托管推理平台，支持将模型打包为标准化 API，提供高性能容器化推理基础设施。 |
 | **OctoAI** | [https://octoai.cloud/](https://octoai.cloud/) | 计算优化的推理平台，帮助开发者以高吞吐低延迟运行和扩展模型。 |
 | **DigitalOcean (GenAI)** | [https://www.digitalocean.com/](https://www.digitalocean.com/) | 开发者友好的云平台，已扩展 GPU 集群和托管服务，适合初创团队从实验到生产的 AI 部署。 |
-| **Inference.net** | [https://inference.net/](https://inference.net/) | 分布式计算网络的 Serverless 推理平台和网关，支持路由流量到多个下游提供商。 |
-| **ShareAI** | [https://shareai.now/](https://shareai.now/) | 市场化模型聚合平台，提供 OpenAI 兼容 API，内置延迟/成本可视化和流量路由。 |
 | **NVIDIA NIM** | [https://build.nvidia.com/](https://build.nvidia.com/) | 英伟达官方的推理微服务，提供经过极致优化的各种开源大模型标准 API。 |
 | **AkashML** | [https://akash.network/](https://akash.network/) | 去中心化云计算网络 (Akash Network) 上的 AI API 托管服务，具有高性价比算力。 |
 | **AtlasCloud** | [https://www.atlascloud.ai/](https://www.atlascloud.ai/) | 云计算和 AI 推理服务提供商，提供高性能的大模型 API。 |
@@ -148,7 +141,6 @@
 | **GMICloud** | [https://www.gmicloud.ai/](https://www.gmicloud.ai/) | 面向全球的 GPU 云服务，提供托管的大模型推理服务端点。 |
 | **InceptionLabs** | [https://www.inceptionlabs.ai/](https://www.inceptionlabs.ai/) | 新兴的 AI 推理初创公司，提供特定的模型 API 接入服务。 |
 | **Inceptron** | [https://www.inceptron.io/](https://www.inceptron.io/) | 北欧地区 (芬兰节点为主) 的 AI 算力与推理服务。 |
-| **InferenceNet** | [https://inference.net/](https://inference.net/) | 去中心化和分布式计算网络的 Serverless 推理平台。 |
 | **Infermatic** | [https://infermatic.ai/](https://infermatic.ai/) | 高性价比的开源语言模型推理 API，广受开源开发者欢迎。 |
 | **Ionstream** | [https://ionstream.ai/](https://ionstream.ai/) | 高吞吐量 AI 推理与数据流处理平台。 |
 | **Mancer** | [https://mancer.tech/](https://mancer.tech/) | 提供未被过度审查 (uncensored) 和角色扮演优化的开源模型 API。 |
@@ -161,7 +153,6 @@
 | **Phala Network** | [https://phala.network/](https://phala.network/) | 基于 TEE (可信执行环境) 的去中心化 AI 推理，主打绝对的数据隐私。 |
 | **Relace** | [https://www.relace.ai/](https://www.relace.ai/) | 企业级 AI 流程自动化及 API 端点提供商。 |
 | **Modular** | [https://www.modular.com/](https://www.modular.com/) | MAX 引擎开发者，提供异构硬件上极速的 AI 模型推理端点。 |
-| **Sourceful** | [https://www.sourceful.com/](https://www.sourceful.com/) | 提供稳定的大模型路由与推理服务。 |
 | **Venice** | [https://venice.ai/](https://venice.ai/) | 隐私优先的生成式 AI 平台，通过其 API 获取无许可、本地化的开源模型体验。 |
 | **Weights & Biases (WandB)** | [https://wandb.ai/](https://wandb.ai/) | MLOps 巨头，其 W&B Serverless 端点为开发者提供可观测的推理 API。 |
 | **Z.AI** | [https://chat.z.ai/](https://chat.z.ai/) | 新加坡的 AI 应用与聚合平台，提供各类前沿大模型接口。 |
@@ -175,14 +166,14 @@
 | 分类 | 数量 |
 | --- | --- |
 | 国内原始大模型厂商 | 29 家 |
-| 国内算力/聚合云服务平台 | 16 家 |
+| 国内算力/聚合云服务平台 | 12 家 |
 | 国外原始大模型厂商 | 27 家 |
-| 国外云服务/算力/聚合平台 | 59 家 |
-| **合计** | **131 家** |
+| 国外云服务/算力/聚合平台 | 54 家 |
+| **合计** | **122 家** |
 
 ### 与 README.md 的关系
 
-本文件为**全量数据源/检索底稿**，`README.md` 中 Part 1（白嫖指南 24 家）和 Part 2（编程订阅 7 家）的所有提供商均已完整包含在本列表中。后续将基于本文件进行筛选更新。
+本文件为**中大型模型 API 提供商名单**，`README.md` 中 Part 1（白嫖指南）和 Part 2（编程订阅计划）的官方可核验主体均与本文件保持对齐。第三方中转/聚合网关全量汇总见 [Third_Party_API_Relays_All.md](Third_Party_API_Relays_All.md)，推荐名单见 [Third_Party_API_Relays.md](Third_Party_API_Relays.md)。由于 README 排名暂时不变，README 中已有的 OpenRouter、Inference.net、DMXAPI、数眼智能等条目仍保留在原位置，暂不迁入第三方中转名单，也不在该名单重复登记。
 
 ### 数据时效性
 

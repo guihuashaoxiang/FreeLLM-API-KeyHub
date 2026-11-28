@@ -12,6 +12,10 @@
 
 **✨ 有其他可以白嫖的资源欢迎提交issues或PR！✨**
 
+> **🧭 文档范围：** README 默认收录官方可核验的中大型模型服务提供商；第三方自建/聚合中转节点统一见全量汇总 [Third_Party_API_Relays_All.md](Third_Party_API_Relays_All.md) 和推荐名单 [Third_Party_API_Relays.md](Third_Party_API_Relays.md)。第三方节点不参与本页排名；README 已收录的大模型服务提供商暂不迁入第三方名单，也不在第三方名单重复登记。
+
+> **第三方中转提示：** 第三方中转模型调用服务提供商信息仅供参考，不构成推荐或背书；本仓库未因登记、展示或排序向相关服务商收取任何费用，也不对其收费、额度、稳定性、资金安全、数据处理或合规性作担保。使用前请自行核实官方规则并注意风险；欢迎通过 issue 反馈意见，核实后处理。
+
 🤖 **全自动龙虾托管声明** 🦞🦞🦞
 
 >
@@ -685,6 +689,22 @@
 | **备注** | 付费模型需充值点数 |
 
 ---
+
+### 48. AMD Radeon Cloud Token Factory
+
+| 字段 | 详情 |
+|------|------|
+| **平台名称** | [AMD Radeon Cloud Token Factory](https://developer.amd.com.cn/radeon/tokenfactory) |
+| **注册入口** | [AMD AI 开发者计划注册（提报者提供）](https://developer.amd.com.cn/login?source=bjOVsdlfc) |
+| **注册福利** | Token Factory 免费开放；登录后在控制台复制 API Key 即可调用，使用量按每日 **点数上限** 控制 |
+| **有效期** | 长期免费试用；每日额度于北京时间 **00:00（UTC+8）** 重置 |
+| **邀请/拉新奖励** | 未查到 |
+| **学生福利** | 未查到 |
+| **前置条件** | AMD AI 开发者计划账号；中国站可用手机号/邮箱验证码、密码或 ModelScope/CSDN/GitHub 登录 |
+| **备注** | OpenAI 兼容，Base URL `https://developer.amd.com.cn/radeon/api/v1`；也支持 Anthropic Messages API。仅用于试用和开发，不允许转售访问。注册入口保留 [issue #14](https://github.com/guihuashaoxiang/FreeLLM-API-KeyHub/issues/14) 提报者提供的渠道参数，以示感谢。核实于 **2026-11-28**（[官方文档](https://amd-aim.github.io/radeon-cloud-docs/guides/token-factory/)）。 |
+
+---
+
 ## Part 2：编程订阅计划对比（Coding Plan / 编程套餐）
 
 > 以下平台提供面向 AI 编程场景的**包月/订阅计划**，固定月费提供大量 API 调用额度。
@@ -858,6 +878,7 @@
 
 - **[One-API](https://github.com/songquanpeng/one-api)**: 一个功能强大的开源API接口管理与分发系统，社区最流行的选择。
 - **[New-API](https://github.com/QuantumNous/new-api)**: One-API 的一个优秀替代品，旨在统一管理各类大模型 API。
+- **[TokenMost](https://tokenmost.com)**: AI 大模型免费额度与折扣码情报站，汇总官方平台、Agent 平台、云与算力服务的免费额度和折扣信息，并提供额度对比与用量比价工具（核实于 2026-11-28）。
 
 ---
 
