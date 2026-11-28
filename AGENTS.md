@@ -17,6 +17,16 @@ This project is managed through GitHub CLI (`gh`) at `guihuashaoxiang/FreeLLM-AP
 
 Place user-facing updates in the existing document instead of creating provider-specific files unless the content has a distinct long-term purpose.
 
+## Git Transport
+
+This project disables SSH authentication for Git operations. Use the GitHub CLI (`gh`) HTTPS credential channel with an HTTPS `origin`:
+
+- `origin` must be `https://github.com/guihuashaoxiang/FreeLLM-API-KeyHub.git`.
+- Run `gh auth setup-git` so `credential.https://github.com` uses the gh helper.
+- Direct GitHub access is unavailable; set `http.proxy` and `https.proxy` to `socks5h://127.0.0.1:29999` in the local Git config.
+- Push with `git push origin main` and fetch with `git fetch origin`. Do not try SSH first, wait for SSH failures, or build temporary token URLs.
+- Never print or commit `gh auth token` values. If the connection resets, retry on the same gh/HTTPS/29999 channel.
+
 ## Browser Verification
 
 Use only the ChatGPT Codex internal browser (`iab`) for web verification. Keep tabs hidden, do not operate the user's physical browser windows or user-owned tabs, and do not fall back to Edge, Chrome, or any native GUI browser if the internal browser is blocked. Record the internal-browser limitation in the verification note instead. Always capture the source URL and exact verification date.
