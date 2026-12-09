@@ -9,9 +9,9 @@ Use `uv` for all future Python environment and command work in this project, inc
 This project is managed through GitHub CLI (`gh`) at `guihuashaoxiang/FreeLLM-API-KeyHub`. Use `gh` for repository, issue, pull request, and release work when authentication is available. The installed executable is at `C:\Users\guihua\AppData\Local\Microsoft\WinGet\Packages\GitHub.cli_Microsoft.Winget.Source_8wekyb3d8bbwe\bin\gh.exe`; it may not be on `PATH`, so invoke it by that absolute path when `gh` is not found.
 
 - `README.md` is the primary, ranked guide to free LLM API resources and coding plans.
-- `LLM_API_Providers_All.md` is the broader provider inventory and should remain consistent with the README where entries overlap.
-- `Third_Party_API_Relays_All.md` is the standalone full inventory for third-party self-built, aggregation, and relay API providers, similar to `LLM_API_Providers_All.md`. All new third-party relay entries belong there first, including unverified candidates.
-- `Third_Party_API_Relays.md` is the final recommended list of third-party relay providers. Promote entries from the full inventory only after verification; keep rejected/not-yet-collected items and reasons at the end. Do not add third-party relays to README rankings or create provider-specific Markdown files.
+- `大模型服务商汇总.md` is the broader provider inventory and should remain consistent with the README where entries overlap.
+- `第三方中转站汇总.md` is the standalone full inventory for third-party self-built, aggregation, and relay API providers, similar to `大模型服务商汇总.md`. All new third-party relay entries belong there first, including unverified candidates.
+- `第三方中转白嫖.md` is a curated information collection of free third-party relay providers (informational only, not a recommendation list; only `README.md` is the primary verified guide). Promote entries from the full inventory only after screening; keep rejected/not-yet-collected items and reasons at the end, and always preserve strong risk and privacy/data-protection warnings. Do not add third-party relays to README rankings or create provider-specific Markdown files.
 - `README.assets/` contains images referenced by the documentation. Use relative paths such as `README.assets/example.jpg`.
 - `logs/`, `提示词/`, `_检索缓存/`, and `*.ps1` are ignored local working materials; do not add them to commits.
 
@@ -37,8 +37,8 @@ There is no build step or automated test suite. Review changes from the reposito
 
 ```powershell
 git diff --check
-git diff -- README.md LLM_API_Providers_All.md
-rg -n '^#{1,4} ' README.md LLM_API_Providers_All.md
+git diff -- README.md 大模型服务商汇总.md
+rg -n '^#{1,4} ' README.md 大模型服务商汇总.md
 git status --short
 ```
 
