@@ -1,6 +1,6 @@
 # 第三方中转服务商全量汇总
 
-> 📅 最后更新：2026-11-28
+> 📅 最后更新：2026-12-09
 > 📂 所属项目：FreeLLM-API-KeyHub
 > 📝 定位：第三方自建、聚合、转发 API 服务商的全量检索底稿（不区分是否收录）。
 
@@ -30,7 +30,7 @@
 
 ## 全量服务商汇总
 
-本表合并原有登记与批量登记，共 120 条；收录仅表示已登记，不构成推荐或背书。
+本表合并原有登记与批量登记，共 122 条；收录仅表示已登记，不构成推荐或背书。
 批量抓取的链接仅保留协议、主机和路径，清除邀请码、推广及查询参数；issue/PR 有效投稿的邀请链接与维护者自有邀请链接按规则保留。动态指标和其他属性仍需向服务商官方页面复核。
 
 | 序号 | 服务商 | 服务域名 | 类型/归类 | 状态 | 登记信息 | 模型厂家 | 待核项 | 来由 |
@@ -155,6 +155,8 @@
 | 118 | FoxRouter | [foxrouter.org](https://foxrouter.org) | 第三方 API 中转/聚合 | `[未核验]` | 模型 69 个；认证：企业认证；在线率 79.4%；延迟 8.58s；支付：USDT、微信、支付宝、对公转账；退款：暂无信息；发票：是；评价：暂无评分 | Anthropic、OpenAI、DeepSeek、月之暗面、智谱、阿里云、Google、MiniMax、腾讯、小米、xAI | 官方免费额度、主体、限速、退款与发票条款、数据策略 | 批量登记 |
 | 119 | Token-AI | [tken.lol](https://tken.lol) | 第三方 API 中转/聚合 | `[未核验]` | 模型 57 个；认证：企业认证；在线率 99.7%；延迟 5.71s；支付：USDT、微信、支付宝、对公转账；退款：否；发票：是；评价：2.6/5（5 条） | OpenAI、Anthropic、阿里云、DeepSeek、Google、月之暗面、智谱、xAI | 官方免费额度、主体、限速、退款与发票条款、数据策略 | 批量登记 |
 | 120 | ElonAI | [elonai.cc](https://elonai.cc) | 第三方 API 中转/聚合 | `[未核验]` | 模型 90 个；认证：企业认证；在线率 93.1%；延迟 5.42s；支付：暂无信息；退款：暂无信息；发票：暂无信息；评价：4/5（5 条） | OpenAI、xAI、Anthropic、DeepSeek、智谱、阿里云、Google、MiniMax、月之暗面、腾讯、小米、ByteDance | 官方免费额度、主体、限速、退款与发票条款、数据策略 | 批量登记 |
+| 121 | Impact Relay | [impact-relay.com](https://impact-relay.com) | 第三方 API 聚合/网关 | `[初步核验]` `[站主自荐]` `[限制]` | 2026-12-09 核验：/v1/models 公开返回 50 个条目，含 7 个 0 价语言模型（共享容量、无固定配额，繁忙返回 503/429，提交者自测均 503）；无注册赠金；其余按 token 预付费（≥$50 充赠 5%–15%）；支付：银行卡、SBP、加密货币；支持退还未使用余额；不存请求/回复正文 | OpenAI、Anthropic、Google、xAI、智谱、DeepSeek、阿里云、月之暗面、Amazon、腾讯 | 运营主体（条款第 17 节未填写）、免费模型实际可用性 | [Issue #15](https://github.com/guihuashaoxiang/FreeLLM-API-KeyHub/issues/15)（站主自荐） |
+| 122 | OmniKey | [omnikey-alpha.vercel.app](https://omnikey-alpha.vercel.app) | 个人自建免费聚合网关 | `[初步核验]` `[限制]` | 2026-12-09 核验：首页称免绑卡免费创建 Omni_live_... Key，OpenAI 兼容（/v1），含 omnikey/auto 智能路由与 SSE/图像支持；/v1/models 需鉴权（401），/docs 与 /models 返回 404，59+ 模型与具体限额未在公开页展示；个人运营（乌法，含 Terms/Privacy，不存正文，转发外部免费上游） | DeepSeek、OpenAI、NVIDIA、Qwen、Google、Meta 等（待登录后核验完整列表） | 登录后完整模型列表、具体速率与月度配额、实际可用性与稳定性 | [Issue #17](https://github.com/guihuashaoxiang/FreeLLM-API-KeyHub/issues/17) |
 
 ---
 
