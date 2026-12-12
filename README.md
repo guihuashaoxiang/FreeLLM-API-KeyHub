@@ -705,6 +705,21 @@
 
 ---
 
+### 49. OpenCSG 传神
+
+| 字段 | 详情 |
+|------|------|
+| **平台名称** | [OpenCSG 传神](https://opencsg.com) |
+| **活动/领取入口** | [开放引力 OPC 先锋挑战赛（提报者提供）](https://opencsg.com/academy/hackathon/b71a9b25-cd68-4632-bc0b-22833e18517a?invite=v84b8CJE4j2TOlDCwRnC4Q) |
+| **注册福利** | 一次性注册/活动赠额（非永久免费）：提报反馈注册并实名认证可领 **30 元 Token 券** + **1 个月 CSGLite 订阅**（原价 39 元）；报名「开放引力 OPC 先锋挑战赛（盐城站）」（2026/12/3–2027/1/8）可参与领取报名轮 Token 券（提报反馈为 **20 元 Token 券**，约 3 天审核到账），具体名额与金额以官方发放页面为准 |
+| **有效期** | 提报反馈 Token 券有效期 **3 个月**（官方活动页注明以发放页面为准） |
+| **邀请/拉新奖励** | 官方活动页注明提供推荐奖励（提报反馈为邀请好友 **20 元/人**，以官方发放页面为准） |
+| **学生福利** | 官方活动页注明含校园行体验券（具体以活动通知为准） |
+| **前置条件** | 注册 OpenCSG 账号并完成实名/账号验证，无需绑卡 |
+| **备注** | OpenAI 兼容，Base URL `https://opencsg.com/aigateway/v1`；公开 `/models` 列表包含 `deepseek-v4-pro`、`deepseek-v4.1-flash-1017`、`kimi-k3`、`qwen3.8-max`、`glm-5.3`、`MiniMax-M2.5`、`OpenCSG/Agentic-27B` 等模型。活动入口保留 [issue #18](https://github.com/guihuashaoxiang/FreeLLM-API-KeyHub/issues/18) 提报者提供的邀请参数，以示感谢。核实于 **2026-12-12**（[API 文档](https://opencsg.com/docs/en/inferencefinetune/model_api_quickstart) / [活动页](https://opencsg.com/academy/hackathon/b71a9b25-cd68-4632-bc0b-22833e18517a)）。 |
+
+---
+
 ## Part 2：编程订阅计划对比（Coding Plan / 编程套餐）
 
 > 以下平台提供面向 AI 编程场景的**包月/订阅计划**，固定月费提供大量 API 调用额度。
