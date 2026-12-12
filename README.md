@@ -895,6 +895,7 @@
 - **[New-API](https://github.com/QuantumNous/new-api)**: One-API 的一个优秀替代品，旨在统一管理各类大模型 API。
 - **[TokenMost](https://tokenmost.com)**: AI 大模型免费额度与折扣码情报站，汇总官方平台、Agent 平台、云与算力服务的免费额度和折扣信息，并提供额度对比与用量比价工具（核实于 2026-11-28）。
 - **[Token FBI（Token 情报局）](https://token-fbi.com/)**: 开源、免登录的免费 AI 大模型与编程工具额度情报站，每日自动巡检核验 53+ 个免绑卡渠道（支持按 DeepSeek/Qwen/GLM/Kimi 等模型与场景筛选，并开放结构化 `data.json` 数据集，核实于 2026-12-07）。
+- **[free-llm-api-limits](https://github.com/danxiaogui0806-creator/free-llm-api-limits)**: 开源数据集，横向对比 30+ 家免费 LLM API 的速率限制、上下文窗口、是否需绑卡与可用模型，CSV 格式便于自建比价表（收录于 2026-12-12）。
 
 ---
 
