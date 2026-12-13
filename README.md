@@ -4,7 +4,7 @@
 
 > ⚠️ **声明**：本仓库不提供任何 API Key，仅整理官方公开的免费资源与套餐信息。
 >
-> - **飞书在线文档**：[https://my.feishu.cn/wiki/PrlGwiZDAiKzUYklstqcQyXsnrh](https://my.feishu.cn/wiki/PrlGwiZDAiKzUYklstqcQyXsnrh)
+> - **飞书在线知识库**：[https://my.feishu.cn/wiki/FPZpweav8i134fkfZyQckbN8nEe](https://my.feishu.cn/wiki/FPZpweav8i134fkfZyQckbN8nEe)（已重构为飞书知识库）
 > - **GitHub 仓库**：[https://github.com/guihuashaoxiang/FreeLLM-API-KeyHub](https://github.com/guihuashaoxiang/FreeLLM-API-KeyHub)
 > - **快速导航**：[Part 1 白嫖指南](#part-1白嫖指南免费额度检索) · [Part 2 编程订阅计划](#part-2编程订阅计划对比coding-plan--编程套餐) · [横向对比速览](#编程订阅计划横向对比速览) · [综合推荐](#-综合推荐) · [推荐工具](#推荐工具-)
 
