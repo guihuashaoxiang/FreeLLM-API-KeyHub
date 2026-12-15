@@ -529,6 +529,20 @@
 
 ---
 
+### 41. openKylin（开放麒麟 Token 中心）
+
+| 字段 | 详情 |
+|------|------|
+| **平台名称** | [openKylin（开放麒麟 Token 中心）](https://www.openkylin.top/downloads/) |
+| **官方说明** | [Token 中心上新说明](https://www.openkylin.top/news/4131-cn.html) · [3.0 发布公告](https://www.openkylin.top/news/4098-cn.html) · [模型更新公告](https://bbs.openkylin.top/t/topic/173753) |
+| **注册福利** | 安装 **openKylin 3.0** 后，在预装「Token 中心」申请审批并领取 API Key，每日「打卡签到」可领免费 Token（官方新闻未写死每日具体数值；投稿人实测反馈约 **100 万+/日**，连签可达约 **250 万/日**，以客户端显示为准） |
+| **有效期** | 官方说明「坚持每天签到，额度可持续累积」（具体有效期及规则以客户端为准） |
+| **邀请/拉新奖励** | 官方公告称邀请好友参与可获额外加成；领取时可填写投稿人邀请码 **`OKY-INV-U4AF`**（保留 [issue #22](https://github.com/guihuashaoxiang/FreeLLM-API-KeyHub/issues/22) 提报者邀请码） |
+| **前置条件** | ⚠️ **装机与审批门槛**：必须安装 openKylin 3.0 操作系统（支持 x86 / ARM / RISC-V / LoongArch），通过系统桌面 GUI「Token 中心」登录、**绑定设备**并通过审批后方可领取（完整 API Key 仅显示一次；非网页邮箱直领） |
+| **备注** | OpenAI 兼容，Base URL `https://llm-gateway.openkylin.top/v1`；公开 `/v1/models` 返回 9 个模型，含 `qwen3.8-max`、`qwen3.7-max`、`qwen3.7-plus`、`deepseek-v4-pro`、`deepseek-v4.1-flash`（原 `deepseek-v4-flash` 已自动映射至 4.1）等（核实于 **2026-12-15**）。 |
+
+---
+
 ## Part 2：编程订阅计划对比（Coding Plan / 编程套餐）
 
 > 以下平台提供面向 AI 编程场景的**包月/订阅计划**，固定月费提供大量 API 调用额度。
