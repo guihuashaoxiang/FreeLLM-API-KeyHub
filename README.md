@@ -543,6 +543,19 @@
 
 ---
 
+### 42. 蚂蚁数科 DTMaaS（蚂蚁 MaaS）
+
+| 字段 | 详情 |
+|------|------|
+| **平台名称** | [蚂蚁数科 DTMaaS](https://maas.antdigital.com/) |
+| **邀请/注册入口** | [新用户邀请入口（提报者提供）](https://maas.antdigital.com/invite/W6KQSNHN)（邀请码 **`W6KQSNHN`**） |
+| **注册福利** | **Agent Credit 免费版（¥0/月）**含 **1,000 Credits**；**Coding Plan 免费版（¥0）**提供 **7 天试用**；新用户注册后 **24 小时内补录邀请码**，双方各得 **2,000 Credits**（具体有效期及上限以控制台实时公告为准） |
+| **邀请/拉新奖励** | 通过邀请链接注册或在注册后 24 小时内补录邀请码，双方各得 **2,000 Credits**（保留 [issue #28](https://github.com/guihuashaoxiang/FreeLLM-API-KeyHub/issues/28) 提报者邀请链接与邀请码） |
+| **前置条件** | 需通过支付宝 / 数字科技统一登录（`cloudauth.cloud.alipay.com`）扫码登录 |
+| **备注** | 官方公开接口实测列出 **141 款模型**，覆盖 16 家厂商（`DeepSeek`、`Qwen`、`MiniMax`、`Zhipu`、`Moonshot`、`StepFun`、`Xiaomi`、`InclusionAI`、`AntDigital`、`KlingAI` 等），代表模型含 `deepseek-v4.1-flash-1214`、`deepseek-v4-pro-0813`、`qwen4-max`、`minimax-m4`、`glm-5.4`、`kimi-k3.1-pro`、`step-5-preview`、`mimo-v2.6-pro`、`ling-3.2-air` 等；兼容 OpenAI（`https://maas-api.antdigital.com/v1/chat/completions`）、Anthropic（`/v1/messages`）及 DashScope 协议；另提供 Coding Plan（¥9.9–¥199.9/月）与 Agent Credit 付费档（¥29–¥1,289/月）。注：2026-12-19 扫码登录出现跳回未登录现象，以上模型与套餐数据由官方公开只读接口核验（邀请奖励规则经提报与多方社区反馈交叉印证）。 |
+
+---
+
 ## Part 2：编程订阅计划对比（Coding Plan / 编程套餐）
 
 > 以下平台提供面向 AI 编程场景的**包月/订阅计划**，固定月费提供大量 API 调用额度。
