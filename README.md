@@ -38,21 +38,7 @@
 
 ---
 
-### 2. 蚂蚁数科 DTMaaS（蚂蚁 MaaS）
-
-| 字段 | 详情 |
-|------|------|
-| **平台名称** | [蚂蚁数科大模型服务平台（DTMaaS）](https://maas.antdigital.com/) |
-| **邀请注册入口** | [提报者邀请链接（含邀请码 `W6KQSNHN`）](https://maas.antdigital.com/invite/W6KQSNHN) |
-| **注册福利** | Token Plan for Agent 提供 **免费版（`¥0`，1,000 Credits，新客限 1 次）**；另在模型广场提供 **5 款限时免费模型**（`LingSante-3.1-air-VL`、`LingSante-MedGuard-4B`、`LingSante-3.1-flash`、`LingDT-Decision-Fast-1.0`、`LingDT-Decision-1.0`，后者标 `60 RPM`） |
-| **有效期** | 套餐 Credits 按周期发放，到期未用完不结转、不退款（具体期限以控制台为准） |
-| **邀请/拉新奖励** | 控制台横幅已核实：「**邀请新人，各得积分，注册成功各得 2,000 Credits**」；提报反馈新用户注册后 **24 小时内补录邀请码**生效（因核验时登录会话过期，补录时限弹窗规则以控制台内实际显示为准）。保留 [issue #28](https://github.com/guihuashaoxiang/FreeLLM-API-KeyHub/issues/28) 提报者邀请链接与邀请码 **`W6KQSNHN`** |
-| **前置条件** | 需通过蚂蚁数字科技统一登录（`cloudauth.cloud.alipay.com`）注册并进入控制台创建 API Key（含 Token Plan API Key 与按量付费 API Key 两种） |
-| **备注** | 蚂蚁集团旗下企业级 MaaS 平台，聚合 **141 款**模型（16 家厂商）。统一 Base URL `https://maas-api.antdigital.com/v1`，兼容 OpenAI 与 Anthropic 协议（支持 Claude Code、OpenCode、Qwen Code、OpenClaw 等）；Token Plan 另提供探索版 ¥29/月（3,750 Credits）至规模版 ¥1,289/月（200,000 Credits），按模型倍率计费（以 `qwen3.7-plus` 为 1x 基准）。核实于 **2026-12-19**。 |
-
----
-
-### 3. 智谱AI（GLM）
+### 2. 智谱AI（GLM）
 
 | 字段 | 详情 |
 |------|------|
@@ -66,7 +52,7 @@
 
 ---
 
-### 4. 美团 (LongCat)
+### 3. 美团 (LongCat)
 
 | 字段 | 详情 |
 |------|------|
@@ -79,7 +65,7 @@
 
 ---
 
-### 5. 阿里云百炼（Model Studio）
+### 4. 阿里云百炼（Model Studio）
 
 | 字段 | 详情 |
 |------|------|
@@ -92,7 +78,7 @@
 
 ---
 
-### 6. 百度智能云千帆
+### 5. 百度智能云千帆
 
 | 字段 | 详情 |
 |------|------|
@@ -105,7 +91,7 @@
 
 ---
 
-### 7. 腾讯云混元
+### 6. 腾讯云混元
 
 | 字段 | 详情 |
 |------|------|
@@ -117,7 +103,7 @@
 
 ---
 
-### 8. MiniMax (稀宇科技)
+### 7. MiniMax (稀宇科技)
 
 | 字段 | 详情 |
 |------|------|
@@ -130,7 +116,7 @@
 
 ---
 
-### 9. Kimi 开放平台 (月之暗面)
+### 8. Kimi 开放平台 (月之暗面)
 
 | 字段 | 详情 |
 |------|------|
@@ -142,7 +128,7 @@
 
 ---
 
-### 10. 火山方舟（Volcengine Ark）
+### 9. 火山方舟（Volcengine Ark）
 
 | 字段 | 详情 |
 |------|------|
@@ -156,7 +142,7 @@
 
 ---
 
-### 11. PPIO 派欧云
+### 10. PPIO 派欧云
 
 | 字段 | 详情 |
 |------|------|
@@ -169,7 +155,7 @@
 
 ---
 
-### 12. DeepSeek（深度求索）
+### 11. DeepSeek（深度求索）
 
 | 字段 | 详情 |
 |------|------|
@@ -181,7 +167,7 @@
 
 ---
 
-### 13. 科大讯飞星火
+### 12. 科大讯飞星火
 
 | 字段 | 详情 |
 |------|------|
@@ -193,7 +179,7 @@
 
 ---
 
-### 14. StreamLake (快手)
+### 13. StreamLake (快手)
 
 | 字段 | 详情 |
 |------|------|
@@ -205,7 +191,7 @@
 
 ---
 
-### 15. 中国电信 (天翼AI)
+### 14. 中国电信 (天翼AI)
 
 | 字段 | 详情 |
 |------|------|
@@ -217,7 +203,7 @@
 
 ---
 
-### 16. 商汤大装置（SenseNova）
+### 15. 商汤大装置（SenseNova）
 
 | 字段 | 详情 |
 |------|------|
@@ -229,7 +215,7 @@
 
 ---
 
-### 17. 中国移动 MoMA
+### 16. 中国移动 MoMA
 
 | 字段 | 详情 |
 |------|------|
@@ -241,7 +227,7 @@
 
 ---
 
-### 18. 数眼智能 (DataEye)
+### 17. 数眼智能 (DataEye)
 
 | 字段 | 详情 |
 |------|------|
@@ -254,7 +240,7 @@
 
 ---
 
-### 19. 360智脑
+### 18. 360智脑
 
 | 字段 | 详情 |
 |------|------|
@@ -266,7 +252,7 @@
 
 ---
 
-### 20. 云知声 (山海 / MaaS)
+### 19. 云知声 (山海 / MaaS)
 
 | 字段 | 详情 |
 |------|------|
@@ -275,6 +261,20 @@
 | **有效期** | U Plan Free 周期重置；`ai.unisound.com` 语音礼包 7 天 / 180 天 / 365 天 |
 | **前置条件** | 注册账号（`maas.unisound.com` 与 `ai.unisound.com` 为独立登录体系；购买付费服务或领认证礼包需完成实名认证） |
 | **备注** | 兼容 OpenAI（Chat/Responses）与 Anthropic 接口（Base URL `https://maas-api.unisound.com/v1/chat/completions`）；除自研山海 `U2` 系列外还托管 DeepSeek-V4、Doubao-Seed-2.1、GLM-5、Kimi K3、Qwen3.8 等多款模型（实测核实于 2026-12-12）。 |
+
+---
+
+### 20. 蚂蚁数科 DTMaaS（蚂蚁 MaaS）
+
+| 字段 | 详情 |
+|------|------|
+| **平台名称** | [蚂蚁数科大模型服务平台（DTMaaS）](https://maas.antdigital.com/) |
+| **邀请注册入口** | [提报者原邀请链接（含邀请码 `W6KQSNHN`，邀请活动已过期）](https://maas.antdigital.com/invite/W6KQSNHN) |
+| **注册福利** | Token Plan for Agent 仍提供 **免费版一月体验（`¥0`，1,000 Credits，新客限 1 次）**，但实测额度消耗较快、实际使用不太耐用；另在模型广场提供 **5 款限时免费模型**（`LingSante-3.1-air-VL`、`LingSante-MedGuard-4B`、`LingSante-3.1-flash`、`LingDT-Decision-Fast-1.0`、`LingDT-Decision-1.0`，后者标 `60 RPM`） |
+| **有效期** | 免费版体验期 **1 个月**；套餐 Credits 按周期发放，到期未用完不结转、不退款（具体期限以控制台为准） |
+| **邀请/拉新奖励** | ❌ **邀请活动已过期**（原「邀请新人双方各得 2,000 Credits」活动已失效；保留 [issue #28](https://github.com/guihuashaoxiang/FreeLLM-API-KeyHub/issues/28) 提报者原链接与邀请码 **`W6KQSNHN`** 记录） |
+| **前置条件** | 需通过蚂蚁数字科技统一登录（`cloudauth.cloud.alipay.com`）注册并进入控制台创建 API Key（含 Token Plan API Key 与按量付费 API Key 两种） |
+| **备注** | 蚂蚁集团旗下企业级 MaaS 平台，聚合 **141 款**模型（16 家厂商）。统一 Base URL `https://maas-api.antdigital.com/v1`，兼容 OpenAI 与 Anthropic 协议（支持 Claude Code、OpenCode、Qwen Code、OpenClaw 等）；Token Plan 另提供探索版 ¥29/月（3,750 Credits）至规模版 ¥1,289/月（200,000 Credits），按模型倍率计费（以 `qwen3.7-plus` 为 1x 基准）。⚠️ 因邀请活动已过期且免费版 1,000 Credits 实测消耗较快不太耐用，已下调排名，仅建议轻度尝鲜（更新于 **2026-12-24**）。 |
 
 ---
 
@@ -699,9 +699,9 @@
 | 排名 | 平台 | 推荐理由 |
 |------|------|---------|
 | 🥇 | **硅基流动（SiliconFlow）** | 注册实名送 **16元** 通用代金券，推荐官双向各得 16 元（至 2026-12-31 上不封顶）；部分小模型永久免费，支持 DeepSeek-V4.1 / GLM-5.3 / Kimi-K3.1 |
-| 🥈 | **蚂蚁数科 DTMaaS（蚂蚁 MaaS）** | 新客领 Token Plan **免费版（¥0，1,000 Credits）** + 5 款限时免费模型；**邀请新人双方各得 2,000 Credits**（可拉新叠加），聚合 141 款模型且兼容 OpenAI / Anthropic 协议 |
-| 🥉 | **科大讯飞星火（星辰 MaaS）** | 实测 **Spark-X2.6 限时免费送 10 亿 Tokens**（31天有效）+ **9 款模型免费推理**，个人尝鲜天花板 |
-| 4 | **美团 (LongCat)** | 实名送 1000 万 Tokens，邀请好友实名双方各再送 1000 万；¥9.90 尝鲜包含 5000 万 Tokens，**Cache 命中免消耗** |
+| 🥈 | **科大讯飞星火（星辰 MaaS）** | 实测 **Spark-X2.6 限时免费送 10 亿 Tokens**（31天有效）+ **9 款模型免费推理**，个人尝鲜天花板 |
+| 🥉 | **美团 (LongCat)** | 实名送 1000 万 Tokens，邀请好友实名双方各再送 1000 万；¥9.90 尝鲜包含 5000 万 Tokens，**Cache 命中免消耗** |
+| 4 | **火山方舟（Volcengine Ark）** | 字节旗下平台，多款前沿大模型（Seed 2.1 / DeepSeek-V4.1 / GLM-5.4 / Kimi K3.1）各享 **50万 Tokens** 免费推理额度 + 安心体验模式 |
 | 5 | **云知声山海 MaaS** | 新上线 **U Plan Free（¥0/月）** 每周 2,500 积分（约 6,068 万 Tokens/周）+ 免费语音/OCR 配额，且 `U2-Decision` 限时免费 |
 
 ### 编程订阅推荐
