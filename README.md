@@ -727,6 +727,7 @@
 - **[New-API](https://github.com/QuantumNous/new-api)**：One-API 的衍生升级版，支持统一分发与额度管理。
 - **[TokenMost](https://tokenmost.com)**：AI 大模型免费额度与折扣码情报站，提供额度对比与用量比价工具（核实于 2026-11-28）。
 - **[Token FBI（Token 情报局）](https://token-fbi.com/)**：开源、免登录的免费 AI 大模型与编程工具额度情报站，每日自动巡检 53+ 个免绑卡渠道并开放结构化 `data.json`（核实于 2026-12-07）。
+- **[LynxFlow](https://www.lynxflow.co/)**：免登录的 AI 工具与模型开放索引（含 410 款工具 `/data/tools.json` 与 60 款模型 `/data/models.json` 公开接口），配套每日免费 API/开发者福利追踪（[freebie](https://blog.lynxflow.co/categories/freebie/)，核实于 2026-12-26）。
 
 ---
 
