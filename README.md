@@ -571,6 +571,18 @@
 
 ---
 
+### 44. Arka API（BuildItOmi）
+
+| 字段 | 详情 |
+|------|------|
+| **平台名称** | [Arka API（BuildItOmi）](https://arka.builditomi.com/) |
+| **注册福利** | 每个账号一次性赠送 **1,000 万 Tokens**（输入与输出合计），**无需绑卡**；另提供首充翻倍活动（充 `$10` 得 `$20`） |
+| **有效期** | **不过期，不重置** |
+| **前置条件** | 注册账号即可，无需绑卡、无需手机号（单账号最多创建 5 个 API Key） |
+| **备注** | 印度 BuildItOmi 厂商自有模型（非中转站），OpenAI 兼容，Base URL `https://api.builditomi.com/v1`；公开 `/v1/models` 含 `arka-1.3-max`（上下文 262,144 Tokens，最大输出 65,536 Tokens，支持文本/图片/音频输入）与 `arka-1.2-max`；官方 [limits](https://arka.builditomi.com/limits) 与 [billing](https://arka.builditomi.com/billing) 确认无固定 RPM/并发限制（繁忙排队），免费额度用完后按量计费输入 `$0.10` / 输出 `$0.40` 每百万 Tokens（核实于 **2027-01-01**）。 |
+
+---
+
 ## Part 2：编程订阅计划对比（Coding Plan / 编程套餐）
 
 > 以下平台提供面向 AI 编程场景的**包月/订阅计划**，固定月费提供大量 API 调用额度。
